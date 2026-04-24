@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Putra Larono - Developer dengan 2+ tahun pengalaman. Spesialisasi HTML, CSS, JavaScript, Python." />
+    <meta name="keywords" content="developer, portfolio, HTML, CSS, JavaScript, Python, web development" />
+    <meta name="author" content="Putra Larono" />
+    <meta property="og:title" content="Putra Larono — Portfolio" />
+    <meta property="og:description" content="Portfolio seorang Developer dengan pengalaman membangun solusi digital." />
+    <meta property="og:type" content="website" />
+    <title>Putra Larono — Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div style="position: sticky; top: 0; z-index: 100; background: rgba(2, 9, 23, 0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border)">
+      <div class="container">
+        <nav style="border-bottom: none">
+          <div class="logo">Portfolio</div>
+          <ul class="nav-links">
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- HERO -->
+      <div class="hero">
+        <div class="hero-inner">
+          <div class="hero-left">
+            <div class="hero-tag">
+              <span class="available-dot"></span>
+              Available for work
+            </div>
+            <h1 class="hero-name">PUTRA <span>LARONO</span></h1>
+            <div class="hero-title">Developer.</div>
+            <p class="hero-bio">
+              <strong>2 tahun pengalaman</strong> membangun solusi digital.<br />
+              Spesialisasi di <strong>HTML · CSS · JavaScript · Python</strong> —<br />
+              dari tampilan yang indah hingga logika yang kuat.
+            </p>
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+              <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+            </div>
+          </div>
+          <div class="hero-right">
+            <div class="avatar-wrap">
+              <div class="avatar-ring"></div>
+              <div class="avatar-ring-mask"></div>
+              <div class="avatar-svg-wrap">
+                <svg viewBox="0 0 148 148" xmlns="http://www.w3.org/2000/svg" width="148" height="148">
+                  <defs>
+                    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#0d1d3a" />
+                      <stop offset="100%" stop-color="#061228" />
+                    </linearGradient>
+                    <linearGradient id="hairGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#1a2a5e" />
+                      <stop offset="100%" stop-color="#0a1535" />
+                    </linearGradient>
+                    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#f5c9a0" />
+                      <stop offset="100%" stop-color="#e8b080" />
+                    </linearGradient>
+                    <linearGradient id="glowGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#38BEFF" stop-opacity="0.3" />
+                      <stop offset="100%" stop-color="#0070F3" stop-opacity="0" />
+                    </linearGradient>
+                    <radialGradient id="eyeGlow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#38BEFF" />
+                      <stop offset="100%" stop-color="#0050c8" />
+                    </radialGradient>
+                  </defs>
+                  <rect width="148" height="148" fill="url(#bgGrad)" />
+                  <circle cx="20" cy="20" r="1" fill="#38BEFF" opacity="0.6" />
+                  <circle cx="128" cy="15" r="1.2" fill="#38BEFF" opacity="0.5" />
+                  <circle cx="135" cy="50" r="0.8" fill="#00C6FB" opacity="0.4" />
+                  <circle cx="12" cy="70" r="1" fill="#38BEFF" opacity="0.3" />
+                  <circle cx="140" cy="100" r="0.8" fill="#38BEFF" opacity="0.4" />
+                  <circle cx="25" cy="110" r="1" fill="#00C6FB" opacity="0.3" />
+                  <ellipse cx="74" cy="60" rx="44" ry="44" fill="url(#glowGrad)" opacity="0.5" />
+                  <rect x="63" y="97" width="22" height="18" rx="4" fill="url(#skinGrad)" />
+                  <path d="M30 148 Q40 110 74 108 Q108 110 118 148Z" fill="#1a2a5e" />
+                  <path d="M74 108 L68 148" stroke="#38BEFF" stroke-width="1" stroke-opacity="0.5" fill="none" />
+                  <path d="M74 108 L80 148" stroke="#38BEFF" stroke-width="1" stroke-opacity="0.5" fill="none" />
+                  <path d="M63 110 Q68 118 74 115 Q80 118 85 110" stroke="#e8f4ff" stroke-width="1.5" fill="none" stroke-linecap="round" />
+                  <ellipse cx="74" cy="70" rx="34" ry="36" fill="url(#skinGrad)" />
+                  <path d="M50 82 Q55 104 74 106 Q93 104 98 82" fill="url(#skinGrad)" />
+                  <path d="M40 65 Q38 38 74 34 Q110 38 108 65 Q108 45 74 40 Q40 45 40 65Z" fill="url(#hairGrad)" />
+                  <path d="M74 36 Q68 20 58 22 Q64 30 62 38Z" fill="#1a2a5e" />
+                  <path d="M74 36 Q74 16 68 14 Q70 26 70 36Z" fill="#253a7a" />
+                  <path d="M74 36 Q80 16 86 14 Q84 26 78 36Z" fill="#1a2a5e" />
+                  <path d="M74 36 Q90 20 96 22 Q88 30 86 38Z" fill="#253a7a" />
+                  <path d="M40 65 Q34 72 36 84 Q42 78 44 68Z" fill="url(#hairGrad)" />
+                  <path d="M108 65 Q114 72 112 84 Q106 78 104 68Z" fill="url(#hairGrad)" />
+                  <path d="M48 52 Q52 40 62 42 Q56 50 56 58Z" fill="#1a2a5e" />
+                  <path d="M58 44 Q66 36 74 38 Q68 46 66 54Z" fill="#253a7a" />
+                  <path d="M84 44 Q88 38 96 44 Q92 52 90 58Z" fill="#1a2a5e" />
+                  <path d="M56 62 Q62 59 68 61" stroke="#1a2a5e" stroke-width="2.5" fill="none" stroke-linecap="round" />
+                  <path d="M80 61 Q86 59 92 62" stroke="#1a2a5e" stroke-width="2.5" fill="none" stroke-linecap="round" />
+                  <ellipse cx="63" cy="71" rx="8" ry="7" fill="#0a1228" />
+                  <ellipse cx="63" cy="71" rx="6" ry="6" fill="url(#eyeGlow)" />
+                  <ellipse cx="63" cy="71" rx="3.5" ry="3.5" fill="#001a50" />
+                  <ellipse cx="63" cy="71" rx="2" ry="2" fill="#38BEFF" opacity="0.9" />
+                  <ellipse cx="60" cy="68.5" rx="1.2" ry="1" fill="white" opacity="0.9" />
+                  <ellipse cx="65" cy="73" rx="0.7" ry="0.5" fill="white" opacity="0.5" />
+                  <path d="M55 68 Q63 64 71 68" stroke="#0d1535" stroke-width="1.5" fill="none" stroke-linecap="round" />
+                  <ellipse cx="85" cy="71" rx="8" ry="7" fill="#0a1228" />
+                  <ellipse cx="85" cy="71" rx="6" ry="6" fill="url(#eyeGlow)" />
+                  <ellipse cx="85" cy="71" rx="3.5" ry="3.5" fill="#001a50" />
+                  <ellipse cx="85" cy="71" rx="2" ry="2" fill="#38BEFF" opacity="0.9" />
+                  <ellipse cx="82" cy="68.5" rx="1.2" ry="1" fill="white" opacity="0.9" />
+                  <ellipse cx="87" cy="73" rx="0.7" ry="0.5" fill="white" opacity="0.5" />
+                  <path d="M77 68 Q85 64 93 68" stroke="#0d1535" stroke-width="1.5" fill="none" stroke-linecap="round" />
+                  <path d="M72 80 Q74 83 76 80" stroke="#c9956a" stroke-width="1.2" fill="none" stroke-linecap="round" />
+                  <path d="M67 90 Q74 95 81 90" stroke="#c9956a" stroke-width="1.8" fill="none" stroke-linecap="round" />
+                  <ellipse cx="40" cy="75" rx="5" ry="7" fill="url(#skinGrad)" />
+                  <ellipse cx="108" cy="75" rx="5" ry="7" fill="url(#skinGrad)" />
+                  <rect x="4" y="126" width="32" height="18" rx="5" fill="#38BEFF" opacity="0.15" />
+                  <text x="20" y="139" text-anchor="middle" font-family="'Syne',sans-serif" font-size="10" font-weight="800" fill="#38BEFF">PL</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STATS -->
+      <section>
+        <div class="section-label">Ringkasan</div>
+        <div class="stats-row">
+          <div class="stat-box">
+            <div class="stat-num">2+</div>
+            <div class="stat-label">Tahun Pengalaman</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">4</div>
+            <div class="stat-label">Tech Stack</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">Semangat Belajar</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <div class="section-label">Tech Stack</div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <div class="skill-name">HTML</div>
+            <div class="skill-level">Beginner</div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="width: 90%; background: #38beff"></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <div class="skill-name">CSS</div>
+            <div class="skill-level">Beginner</div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="width: 85%; background: #00c6fb"></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-level">Beginner</div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="width: 75%; background: #60a5fa"></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🐍</div>
+            <div class="skill-name">Python</div>
+            <div class="skill-level">Beginner</div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="width: 72%; background: #93c5fd"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <div class="section-label">Proyek</div>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-num">01 / Proyek Web</div>
+            <div class="project-title">Landing Page</div>
+            <div class="project-desc">Halaman landing responsif dengan animasi CSS dan layout flexbox yang optimal di semua perangkat.</div>
+            <div class="project-tags"><span class="tag tag-html">HTML</span><span class="tag tag-css">CSS</span><span class="tag tag-js">JS</span></div>
+          </div>
+          <div class="project-card">
+            <div class="project-num">02 / Proyek Python</div>
+            <div class="project-title">Automation Script</div>
+            <div class="project-desc">Script Python untuk otomatisasi tugas repetitif, meningkatkan efisiensi hingga 80%.</div>
+            <div class="project-tags"><span class="tag tag-py">Python</span></div>
+          </div>
+          <div class="project-card">
+            <div class="project-num">03 / Proyek Frontend</div>
+            <div class="project-title">Dashboard Interaktif</div>
+            <div class="project-desc">Dashboard data dengan visualisasi real-time menggunakan JavaScript vanilla dan Chart.js.</div>
+            <div class="project-tags"><span class="tag tag-html">HTML</span><span class="tag tag-css">CSS</span><span class="tag tag-js">JS</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="section-label">Kontak</div>
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:putralarono748@gmail.com">
+            <div class="contact-icon icon-email">📧</div>
+            <div>
+              <div class="contact-info-label">Email</div>
+              <div class="contact-info-val">putralarono748@gmail.com</div>
+            </div>
+          </a>
+          <a class="contact-card" href="https://github.com/infinityzero800" target="_blank" rel="noopener">
+            <div class="contact-icon icon-github">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="rgba(180,180,255,0.8)">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                />
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">GitHub</div>
+              <div class="contact-info-val">infinityzero800</div>
+            </div>
+          </a>
+          <a class="contact-card" href="https://linkedin.com/in/putra-larono" target="_blank" rel="noopener">
+            <div class="contact-icon icon-linkedin">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="rgba(0,160,255,0.9)">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">LinkedIn</div>
+              <div class="contact-info-val">Putra Larono</div>
+            </div>
+          </a>
+          <a class="contact-card" href="https://instagram.com/nagaswara8x" target="_blank" rel="noopener">
+            <div class="contact-icon icon-instagram">📸</div>
+            <div>
+              <div class="contact-info-label">Instagram</div>
+              <div class="contact-info-val">@nagaswara8x</div>
+            </div>
+          </a>
+          <a class="contact-card" href="https://wa.me/6288902862831" target="_blank" rel="noopener">
+            <div class="contact-icon icon-wa">💬</div>
+            <div>
+              <div class="contact-info-label">WhatsApp</div>
+              <div class="contact-info-val">088902862831</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <footer>
+        <p>© 2025 Putra Larono <span class="dot">•</span> Developer</p>
+        <p>Made with <span class="dot">♥</span></p>
+      </footer>
+    </div>
+    <script src="../js/javascript.js"></script>
+  </body>
+</html>
